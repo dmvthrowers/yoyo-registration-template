@@ -46,5 +46,9 @@
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.0",
+    "minimatch@>=7.0.0 <11.0.1": "^11.0.1"
   }
 }
